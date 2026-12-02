@@ -2,13 +2,18 @@
   "version": 1,
   "items": [
     {
-      "type": "photo",
-      "url": "01-full.webp",
-      "preview": "01-inline.webp",
-      "poster": "",
-      "variants": [],
-      "width": 2200,
-      "height": 1650,
+      "type": "video",
+      "url": "01-full.mp4",
+      "preview": "",
+      "poster": "01-poster.webp",
+      "variants": [
+        {
+          "url": "01-inline.mp4",
+          "bitrate": 797337
+        }
+      ],
+      "width": 720,
+      "height": 1280,
       "alt": ""
     },
     {
