@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "photo",
+      "url": "01-full.webp",
+      "preview": "01-inline.webp",
+      "poster": "",
+      "variants": [],
+      "width": 1587,
+      "height": 2116,
+      "alt": ""
+    },
+    {
+      "type": "video",
+      "url": "02-full.mp4",
+      "preview": "",
+      "poster": "02-poster.webp",
+      "variants": [
+        {
+          "url": "02-inline.mp4",
+          "bitrate": 197086
+        }
+      ],
+      "width": 590,
+      "height": 1280,
+      "alt": ""
+    },
+    {
+      "type": "video",
+      "url": "03-full.mp4",
+      "preview": "",
+      "poster": "03-poster.webp",
+      "variants": [
+        {
+          "url": "03-inline.mp4",
+          "bitrate": 375412
+        }
+      ],
+      "width": 720,
+      "height": 1280,
+      "alt": ""
+    },
+    {
+      "type": "video",
+      "url": "04-full.mp4",
+      "preview": "",
+      "poster": "04-poster.webp",
+      "variants": [
+        {
+          "url": "04-inline.mp4",
+          "bitrate": 514606
+        }
+      ],
+      "width": 720,
+      "height": 1566,
+      "alt": ""
+    }
+  ]
+}
