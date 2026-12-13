@@ -15,21 +15,6 @@
       "width": 720,
       "height": 1566,
       "alt": ""
-    },
-    {
-      "type": "video",
-      "url": "02-full.mp4",
-      "preview": "",
-      "poster": "02-poster.webp",
-      "variants": [
-        {
-          "url": "02-inline.mp4",
-          "bitrate": 268109
-        }
-      ],
-      "width": 1056,
-      "height": 720,
-      "alt": ""
     }
   ]
 }

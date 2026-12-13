@@ -18,7 +18,7 @@
       "poster": "",
       "variants": [],
       "width": 1178,
-      "height": 654,
+      "height": 660,
       "alt": ""
     },
     {
@@ -27,8 +27,8 @@
       "preview": "03-inline.webp",
       "poster": "",
       "variants": [],
-      "width": 1157,
-      "height": 1534,
+      "width": 1178,
+      "height": 650,
       "alt": ""
     },
     {
@@ -39,11 +39,11 @@
       "variants": [
         {
           "url": "04-inline.mp4",
-          "bitrate": 583184
+          "bitrate": 385328
         }
       ],
-      "width": 1270,
-      "height": 714,
+      "width": 1272,
+      "height": 716,
       "alt": ""
     }
   ]
