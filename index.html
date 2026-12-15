@@ -146,12 +146,22 @@
       }
 
       .alert-box {
+        display: block;
         background: #fff3f3;
         padding: 12px;
         margin: 15px 0;
         border-radius: 6px;
         font-size: 13px;
         line-height: 1.4;
+      }
+
+      .alert-box strong {
+        display: block;
+        margin-bottom: 8px;
+        color: #b8324c;
+        font-size: 15px;
+        text-decoration: underline;
+        text-underline-offset: 3px;
       }
 
       .qrcode {
@@ -1243,14 +1253,12 @@
     <section class="hero-panel" aria-labelledby="site-title">
       <h1 id="site-title">雨恋女陪殿</h1>
 
-      <div class="alert-box">
-        <p style="color: var(--secondary); margin: 0 0 8px 0">
-          <b>雨恋咨询16</b> · QQ 群号 246986221
-        </p>
+      <a class="alert-box" href="https://qm.qq.com/q/jrMydoCnNS">
+        <strong>点击加入 QQ 点单群「雨恋咨询群」</strong>
         <p style="font-size: 12px; color: #666; margin: 0">
-          进群可咨询点单和优惠，请核对群号，谨防冒充客服。
+          进群可咨询点单和优惠，谨防冒充客服。
         </p>
-      </div>
+      </a>
 
       <div class="hero-actions">
         <button class="hero-copy-button" onclick="copyPageUrl()">复制网页链接</button>
@@ -1260,7 +1268,7 @@
       <img
         class="qrcode"
         src="assets/images/rainlove-qq-group-qr.png?v=2026121501"
-        alt="雨恋咨询16 QQ 群二维码"
+        alt="雨恋咨询群 QQ 二维码"
         width="180"
         height="180"
         decoding="async"
@@ -1275,21 +1283,23 @@
     <div class="info-block">
       <p style="margin: 5px 0"><b>营业时间：</b>全天24小时（上午人不多）</p>
       <p style="margin: 5px 0">
-        <b style="color: var(--secondary)">平台账号：</b>
+        <b style="color: var(--secondary)">TG频道：</b>
         <a
-          href="https://x.com/i/lists/2124041028055482723"
-          class="twitter-icon social-icon"
+          href="https://t.me/yulian_pw"
+          class="social-icon"
           target="_blank"
+          rel="noopener noreferrer"
         >
-          <span class="icon icon-twitter" aria-hidden="true">
-            <svg viewBox="0 0 512 512">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="12" fill="#229ed9" />
               <path
-                d="M389.2 48h70.6L305.6 224.6 480 464H343.1l-92.3-126.8L139.9 464H69.3l164.8-186.1L64 48h139.3l83.2 112.5L389.2 48zm-24.7 374.9h39.1L150.2 85.1h-42L364.5 422.9z"
-                fill="currentColor"
+                d="M5 11.5 18 6.4q1-.4.8.8l-2.1 10.4q-.2 1-1.1.4l-5.1-3.8 5.5-5-7.2 4L5 12.1q-.8-.3 0-.6Z"
+                fill="white"
               />
             </svg>
           </span>
-          <span class="social-text">雨恋女陪列表</span>
+          <span class="social-text">雨恋福利频道</span>
         </a>
       </p>
       <div class="markdown-quote">
