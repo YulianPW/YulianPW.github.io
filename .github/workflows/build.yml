@@ -57,7 +57,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p public
-          cp index.html recruit.html x-embed-preview.html robots.txt sitemap.xml wwid.txt public/
+          cp index.html copy.html recruit.html x-embed-preview.html robots.txt sitemap.xml wwid.txt public/
           rsync -av --exclude '*.md' assets/ public/assets/
 
       - name: Generate version manifest

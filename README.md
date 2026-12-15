@@ -43,11 +43,19 @@ node scripts/validate-staff-data.mjs
 node scripts/import-staff-media.mjs --check
 ```
 
+# 聊天中分享首页链接
+
+部署后，在 QQ 聊天中分享 `https://yulianpw.github.io/copy.html`。打开这个页面时会尝试
+复制雨恋首页网址。若没有显示“首页链接已复制”，点“复制链接”，仍受限时长按网址复制。
+随后在浏览器地址栏粘贴，核对内容是 `https://yulianpw.github.io/`。
+
+复制内容来自 [copy.html](copy.html) 的只读网址框，不接受链接参数。普通首页不自动复制。
+
 # Twitter Card 缓存刷新
 
 如果站点分享图已经更新，但 Twitter 仍然显示旧缓存，可以使用 Twitter Card Validator 强制重新抓取页面：
 
-1. 打开 [Twitter Card Validator](https://cards-dev.twitter.com/validator)。
+1. 打开 [Twitter Card Validator](https://cards-dev.x.com/validator)。
 2. 在输入框里填入你的页面链接。
 3. 点击 `Preview card`。
 

@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f9ff" />
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="复制雨恋首页链接，粘贴到浏览器地址栏打开。" />
+    <title>复制首页链接｜雨恋Club</title>
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        background: #f6f9ff;
+        color: #334d7d;
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC",
+          "Microsoft YaHei", "Segoe UI", sans-serif;
+        text-align: center;
+      }
+
+      main {
+        width: min(100%, 460px);
+        padding: 16px 0 48px;
+      }
+
+      main::before {
+        content: "";
+        display: block;
+        width: min(100%, 50vh);
+        aspect-ratio: 4 / 3;
+        margin: 0 auto;
+        background: url("assets/images/rainlove-mobile-bg.webp?v=20260616")
+          top center / 100% auto no-repeat;
+        mask-image: radial-gradient(ellipse 50% 50%, #000 65%, transparent);
+      }
+
+      h1 {
+        margin: 0;
+        font-family: "Songti SC", "STSong", serif;
+        font-size: clamp(26px, 7.5vw, 32px);
+      }
+
+      h1.copied {
+        color: #207466;
+      }
+
+      p {
+        margin: 10px 16px 24px;
+        color: #536585;
+        font-size: 15px;
+        line-height: 1.6;
+      }
+
+      input,
+      button {
+        box-sizing: border-box;
+        width: min(88%, 360px);
+        min-height: 52px;
+        border-radius: 14px;
+        font: inherit;
+      }
+
+      input {
+        display: block;
+        margin: 0 auto 12px;
+        padding: 0 8px;
+        border: 1px solid #bdd2ef;
+        background: white;
+        color: inherit;
+        text-align: center;
+        font-size: 17px;
+        font-weight: 600;
+      }
+
+      button {
+        -webkit-tap-highlight-color: transparent;
+        border: 0;
+        background: #385f99;
+        color: white;
+        font-weight: 700;
+        cursor: pointer;
+      }
+
+      button:active {
+        background: #334d7d;
+      }
+
+      button svg {
+        margin-right: 8px;
+        vertical-align: -4px;
+      }
+
+      :focus-visible {
+        outline: 3px solid #547bb4;
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div role="status">
+        <h1 id="status">请长按网址复制</h1>
+        <p>打开浏览器，在地址栏粘贴链接并访问。</p>
+      </div>
+      <input
+        id="site-url"
+        aria-label="雨恋首页网址"
+        value="https://yulianpw.github.io/"
+        readonly
+      />
+      <button id="copy" type="button" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="8" y="8" width="13" height="13" rx="3" />
+          <path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2" />
+        </svg><span id="copy-label">复制链接</span>
+      </button>
+    </main>
+    <script>
+      const address = document.getElementById("site-url");
+      const button = document.getElementById("copy");
+      const label = document.getElementById("copy-label");
+      const heading = document.getElementById("status");
+      let latestAttempt = 0;
+
+      function copySelection() {
+        address.focus();
+        address.select();
+        try {
+          return document.execCommand("copy");
+        } catch {
+          return false;
+        }
+      }
+
+      async function copyLink(manual) {
+        const attempt = ++latestAttempt;
+        let copied = false;
+        if (window.isSecureContext && navigator.clipboard?.writeText) {
+          try {
+            await navigator.clipboard.writeText(address.value);
+            copied = true;
+          } catch {
+            // 自动复制受限时留给用户点击，仅在点击时尝试兼容方式。
+          }
+        }
+
+        if (attempt !== latestAttempt) return;
+        if (!copied && manual) {
+          copied = copySelection();
+          if (copied) button.focus();
+        }
+        heading.classList.toggle("copied", copied);
+        if (copied) {
+          heading.textContent = "首页链接已复制";
+          label.textContent = "再次复制";
+        } else if (manual) {
+          heading.textContent = "请长按网址复制";
+          label.textContent = "重试复制";
+        }
+      }
+
+      heading.textContent = "复制雨恋首页链接";
+      button.hidden = false;
+      button.addEventListener("click", () => copyLink(true));
+      if (window.top === window && document.visibilityState === "visible") {
+        copyLink(false);
+      }
+    </script>
+  </body>
+</html>
