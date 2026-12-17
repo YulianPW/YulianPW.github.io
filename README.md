@@ -43,6 +43,13 @@ node scripts/validate-staff-data.mjs
 node scripts/import-staff-media.mjs --check
 ```
 
+# 首页联系方式
+
+首页可扫码或点击「打开 Telegram」加入雨恋福利频道。更换频道时，同步更新
+[首页](index.html) 的频道链接、账号、二维码和分享封面，核对两张图片都能扫到新地址。
+没有 Telegram 的访客可点击「在线客服」打开新标签页。微信和 QQ 内打开 PWManager 引导页，其他浏览器通过短链直达 Chatwoot。
+更换聊天目标时在 PWManager 修改短链。团队或页面短名变化时，同步更新[首页](index.html) 中 `#chatwoot-link` 的 `href`（直达短链）和 `data-guide`（引导页）。
+
 # 聊天中分享首页链接
 
 部署后，在 QQ 聊天中分享 `https://yulianpw.github.io/copy.html`。打开这个页面时会尝试

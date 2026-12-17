@@ -5,11 +5,15 @@
 
     <meta
       property="og:image"
-      content="https://yulianpw.github.io/assets/images/rainlove-qq-group-social-cover.jpg?v=2026121501"
+      content="https://yulianpw.github.io/assets/images/rainlove-telegram-social-cover.png?v=2026121701"
     />
     <meta property="og:image:width" content="1672" />
     <meta property="og:image:height" content="941" />
-    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:type" content="image/png" />
+    <meta
+      property="og:image:alt"
+      content="雨恋女陪殿，扫码加入 TG 福利频道 @yulian_pw。没有 TG？点开网页联系在线客服。"
+    />
     <meta property="og:title" content="雨恋女陪殿" />
     <meta
       property="og:description"
@@ -21,9 +25,12 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:image"
-      content="https://yulianpw.github.io/assets/images/rainlove-qq-group-social-cover.jpg?v=2026121501"
+      content="https://yulianpw.github.io/assets/images/rainlove-telegram-social-cover.png?v=2026121701"
     />
-    <meta name="twitter:image:alt" content="雨恋女陪殿" />
+    <meta
+      name="twitter:image:alt"
+      content="雨恋女陪殿，扫码加入 TG 福利频道 @yulian_pw。没有 TG？点开网页联系在线客服。"
+    />
     <meta name="twitter:title" content="雨恋女陪殿" />
     <meta
       name="twitter:description"
@@ -146,51 +153,101 @@
       }
 
       .alert-box {
-        display: block;
-        background: #fff3f3;
+        margin: 15px auto;
         padding: 12px;
-        margin: 15px 0;
+        background: #fff3f3;
         border-radius: 6px;
-        font-size: 13px;
-        line-height: 1.4;
+        color: #65555d;
+        font-size: 12px;
+        line-height: 1.5;
       }
 
       .alert-box strong {
         display: block;
-        margin-bottom: 8px;
+        margin-bottom: 4px;
         color: #b8324c;
         font-size: 15px;
-        text-decoration: underline;
-        text-underline-offset: 3px;
+      }
+
+      .contact-panel {
+        max-width: 420px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.94);
+        border: 1px solid #d9e6f4;
+        border-radius: 18px;
+        box-shadow: 0 8px 24px rgba(52, 82, 120, 0.1);
+      }
+
+      .telegram-entry {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(4px, 3vw, 20px);
+        padding: 6px 12px 6px 4px;
+        border-radius: 18px 18px 0 0;
       }
 
       .qrcode {
-        width: 180px;
-        height: 180px;
-        display: block;
-        margin: 15px auto;
-        border: 2px solid var(--primary);
-        border-radius: 8px;
-        image-rendering: pixelated;
+        width: min(44%, 185px);
+        height: auto;
       }
 
-      .qrcode-caption {
-        display: flex;
-        flex-direction: column;
+      .channel-details {
+        display: grid;
+        gap: 6px;
+        color: #526883;
+        font-size: 14px;
+      }
+
+      .channel-details strong {
+        color: #24384b;
+        font-size: clamp(14px, 4.3vw, 18px);
+      }
+
+      .telegram-action,
+      .chat-entry-link {
+        display: inline-flex;
         align-items: center;
-        gap: 1px;
-        margin: -7px 0 15px;
-        color: #5c7188;
-        font-size: 12px;
+        justify-content: center;
+        gap: 6px;
+        min-height: 44px;
         font-weight: 700;
-        letter-spacing: 0.06em;
-        text-align: center;
       }
 
-      .qrcode-caption-arrow {
-        color: #789bbf;
-        font-size: 18px;
-        line-height: 1;
+      .telegram-action {
+        background: #0676b6;
+        color: white;
+        padding: 0 12px;
+        margin-top: 6px;
+        border-radius: 999px;
+      }
+
+      .telegram-entry:hover .telegram-action {
+        background: #035d93;
+      }
+
+      .chat-option {
+        margin: 0 16px;
+        padding: 3px 0;
+        border-top: 1px solid #e1ebf5;
+        color: #526883;
+        font-size: 15px;
+      }
+
+      .chat-entry-link {
+        padding: 0 6px;
+        color: #15665e;
+        font-size: 16px;
+        vertical-align: middle;
+      }
+
+      .chat-entry-link:hover {
+        text-decoration: underline;
+      }
+
+      .contact-panel a:focus-visible {
+        outline: 2px solid #0676b6;
+        outline-offset: 2px;
       }
 
       .info-block {
@@ -529,20 +586,6 @@
       .douyin-icon:hover {
         color: #fe2c55;
         transform: scale(1.15);
-      }
-
-      .info-block .social-icon {
-        font-size: 12px;
-        margin-right: 2px;
-        transition: all 0.2s ease;
-        display: inline-flex;
-        align-items: center;
-        gap: 2px;
-      }
-      .info-block .social-text {
-        font-size: 12px;
-        position: relative;
-        top: -0.5px;
       }
 
       .twitter-icon {
@@ -1090,19 +1133,6 @@
           min-height: 40px;
         }
 
-        .hero-panel .qrcode {
-          width: 188px;
-          height: 188px;
-          margin: 12px auto 0;
-          border-color: #24384b;
-          background: white;
-          box-shadow: 0 12px 28px rgba(36, 56, 75, 0.18);
-        }
-
-        .qrcode-caption {
-          margin: 7px 0 0;
-        }
-
         .info-block {
           margin: 10px 0;
           border-radius: 8px;
@@ -1253,55 +1283,78 @@
     <section class="hero-panel" aria-labelledby="site-title">
       <h1 id="site-title">雨恋女陪殿</h1>
 
-      <a class="alert-box" href="https://qm.qq.com/q/jrMydoCnNS">
-        <strong>点击加入 QQ 点单群「雨恋咨询群」</strong>
-        <p style="font-size: 12px; color: #666; margin: 0">
-          进群可咨询点单和优惠，谨防冒充客服。
+      <div class="alert-box">
+        <strong>请认准本页公布的联系方式</strong>
+        谨防冒充客服，切勿向陌生账号转账。
+      </div>
+
+      <div class="contact-panel">
+        <a
+          class="telegram-entry"
+          href="https://t.me/yulian_pw"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="打开 Telegram，加入雨恋福利频道 @yulian_pw"
+        >
+          <img
+            class="qrcode"
+            src="assets/images/rainlove-telegram-qr.png?v=2026121701"
+            alt="雨恋福利频道 Telegram 二维码"
+            width="592"
+            height="592"
+          />
+          <span class="channel-details">
+            <strong>扫码进 TG 福利频道</strong>
+            <span>@yulian_pw</span>
+            <span class="telegram-action">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M2 11.5 21 4q1.4-.6 1.1 1l-3 15q-.3 1.4-1.6.6L10 15l8-7.3-10.4 5.8L2 12.4q-1.2-.4 0-.9Z"
+                  fill="currentColor"
+                />
+              </svg>
+              打开 Telegram
+            </span>
+          </span>
+        </a>
+        <p class="chat-option">
+          没有 Telegram？
+          <a
+            id="chatwoot-link"
+            class="chat-entry-link"
+            href="https://api.metahb.vip/s/yl/kf"
+            data-guide="https://api.metahb.vip/g/yl/kf"
+            title="在新标签页打开在线客服"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M21 11a9 9 0 0 1-9 9 10 10 0 0 1-4-.9L3 21l1.6-5A9 9 0 1 1 21 11Z" />
+              <path d="M8 10h8m-8 4h5" />
+            </svg>
+            在线客服
+          </a>
         </p>
-      </a>
+      </div>
 
       <div class="hero-actions">
         <button class="hero-copy-button" onclick="copyPageUrl()">复制网页链接</button>
         <a class="recruit-entry-link" href="recruit.html">♡ 女宝宝应聘</a>
       </div>
-
-      <img
-        class="qrcode"
-        src="assets/images/rainlove-qq-group-qr.png?v=2026121501"
-        alt="雨恋咨询群 QQ 二维码"
-        width="180"
-        height="180"
-        decoding="async"
-        loading="lazy"
-      />
-      <p class="qrcode-caption">
-        <span class="qrcode-caption-arrow" aria-hidden="true">↑</span>
-        <span>QQ 扫码进群</span>
-      </p>
     </section>
 
     <div class="info-block">
       <p style="margin: 5px 0"><b>营业时间：</b>全天24小时（上午人不多）</p>
-      <p style="margin: 5px 0">
-        <b style="color: var(--secondary)">TG频道：</b>
-        <a
-          href="https://t.me/yulian_pw"
-          class="social-icon"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span class="icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24">
-              <circle cx="12" cy="12" r="12" fill="#229ed9" />
-              <path
-                d="M5 11.5 18 6.4q1-.4.8.8l-2.1 10.4q-.2 1-1.1.4l-5.1-3.8 5.5-5-7.2 4L5 12.1q-.8-.3 0-.6Z"
-                fill="white"
-              />
-            </svg>
-          </span>
-          <span class="social-text">雨恋福利频道</span>
-        </a>
-      </p>
       <div class="markdown-quote">
         <p style="color: var(--secondary); margin: 2px 0">
           <!-- 缩小段落间距 -->
@@ -1428,7 +1481,7 @@
       const LOCAL_MEDIA_FOLDER_PATTERN =
         /^[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?$/;
       const VISUAL_CACHE_ASSETS = [
-        "assets/images/rainlove-qq-group-qr.png?v=2026121501",
+        "assets/images/rainlove-telegram-qr.png?v=2026121701",
       ];
       const VALID_TAGS = ["绿色陪", "女喘陪", "视频陪", "未进店"];
       const HEADLINER_LIMITS = { 视频陪: 3, 女喘陪: 5 };
@@ -1670,6 +1723,11 @@
       }
 
       function init() {
+        // 微信和 QQ 内先显示复制指引，独立 QQ 浏览器仍使用直达短链。
+        if (/MicroMessenger|\bQQ\/|QQTheme\/|Qzone\//i.test(navigator.userAgent)) {
+          const chatLink = document.getElementById("chatwoot-link");
+          chatLink.href = chatLink.dataset.guide;
+        }
         document.getElementById("tagSelect").value = "all";
         bindInfoActions();
         bindStaffDetailsActions();
